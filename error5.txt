@@ -1,0 +1,144 @@
+﻿Starting seed process...
+Seeding Pharmacies...
+Seeded 158 pharmacies.
+Seeding Medications...
+Seeded 2839 medications.
+Seeding Inventory...
+Creating 19140 inventory records. This might take a while...
+node.exe : PrismaClientKno
+wnRequestError: 
+Au caractère Ligne:1 : 1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (P  
+  rismaClientKnownReque   
+ stError: :String) [],    
+ RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+Invalid `prisma.inventory.
+createMany()` invocation 
+in
+C:\Users\Admin\Desktop\loc
+atemed\prisma\seed.ts:132:
+28
+
+  129 const chunkSize = 
+500;
+  130 for (let i = 0; i < 
+inventories.length; i += 
+chunkSize) {
+  131   const chunk = 
+inventories.slice(i, i + 
+chunkSize);
+ÔåÆ 132   await prisma.inv
+entory.createMany(
+Unique constraint failed 
+on the fields: 
+(`pharmacy_id`, 
+`medication_id`)
+    at 
+Gr.handleRequestError (C:\
+Users\Admin\Desktop\locate
+med\node_modules\@prisma\c
+lient\src\runtime\RequestH
+andler.ts:237:13)
+    at Gr.handleAndLogRequ
+estError (C:\Users\Admin\D
+esktop\locatemed\node_modu
+les\@prisma\client\src\run
+time\RequestHandler.ts:183
+:12)
+    at Gr.request (C:\User
+s\Admin\Desktop\locatemed\
+node_modules\@prisma\clien
+t\src\runtime\RequestHandl
+er.ts:152:12)
+    at async a (C:\Users\A
+dmin\Desktop\locatemed\nod
+e_modules\@prisma\client\s
+rc\runtime\getPrismaClient
+.ts:938:24)
+    at async main (C:\User
+s\Admin\Desktop\locatemed\
+prisma\seed.ts:132:5) {
+  code: 'P2002',
+  meta: {
+    modelName: 
+'Inventory',
+    driverAdapterError: 
+DriverAdapterError: 
+UniqueConstraintViolation
+        at 
+LibSqlTransaction.onError 
+(C:\Users\Admin\Desktop\lo
+catemed\node_modules\@pris
+ma\adapter-libsql\dist\ind
+ex-node.js:329:11)
+        at LibSqlTransacti
+on.performIO (C:\Users\Adm
+in\Desktop\locatemed\node_
+modules\@prisma\adapter-li
+bsql\dist\index-node.js:32
+2:12)
+        at async LibSqlTra
+nsaction.executeRaw (C:\Us
+ers\Admin\Desktop\locateme
+d\node_modules\@prisma\ada
+pter-libsql\dist\index-nod
+e.js:306:13)
+        at async 
+e.interpretNode (C:\Users\
+Admin\Desktop\locatemed\no
+de_modules\@prisma\client-
+engine-runtime\src\interpr
+eter\query-interpreter.ts:
+168:18)
+        at async 
+Promise.all (index 0)
+        at async 
+e.interpretNode (C:\Users\
+Admin\Desktop\locatemed\no
+de_modules\@prisma\client-
+engine-runtime\src\interpr
+eter\query-interpreter.ts:
+154:23)
+        at async 
+e.interpretNode (C:\Users\
+Admin\Desktop\locatemed\no
+de_modules\@prisma\client-
+engine-runtime\src\interpr
+eter\query-interpreter.ts:
+272:41)
+        at async 
+e.interpretNode (C:\Users\
+Admin\Desktop\locatemed\no
+de_modules\@prisma\client-
+engine-runtime\src\interpr
+eter\query-interpreter.ts:
+262:25)
+        at async e.run (C:
+\Users\Admin\Desktop\locat
+emed\node_modules\@prisma\
+client-engine-runtime\src\
+interpreter\query-interpre
+ter.ts:94:23)
+        at async 
+e.execute (C:\Users\Admin\
+Desktop\locatemed\node_mod
+ules\@prisma\client\src\ru
+ntime\core\engines\client\
+LocalExecutor.ts:81:12) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.6.0'
+}

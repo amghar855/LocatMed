@@ -1,0 +1,89 @@
+﻿node.exe : C:\Users\Admin\
+Desktop\locatemed\node_mod
+ules\@prisma\client\src\ru
+ntime\getPrismaClient.ts:3
+20
+Au caractère Ligne:1 : 1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (C  
+  :\Users\Admin\...maCl   
+ ient.ts:320:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+        throw new PrismaCl
+ientInitializationError(
+              ^
+
+PrismaClientInitialization
+Error: `PrismaClient` 
+needs to be constructed 
+with a non-empty, valid 
+`PrismaClientOptions`:
+
+```
+new PrismaClient({
+  ...
+})
+```
+
+or
+
+```
+constructor() {
+  super({ ... });
+}
+```
+          
+    at new t (C:\Users\Adm
+in\Desktop\locatemed\node_
+modules\@prisma\client\src
+\runtime\getPrismaClient.t
+s:320:15)
+    at path (C:\Users\Admi
+n\Desktop\locatemed\prisma
+\seed.ts:10:16)
+    at Object.<anonymous> 
+(C:\Users\Admin\Desktop\lo
+catemed\prisma\seed.ts:141
+:4)
+    at Module._compile (no
+de:internal/modules/cjs/lo
+ader:1761:14)
+    at Object.transformer 
+(C:\Users\Admin\Desktop\lo
+catemed\node_modules\tsx\d
+ist\register-D46fvsV_.cjs:
+3:1104)
+    at Module.load (node:i
+nternal/modules/cjs/loader
+:1481:32)
+    at Module._load (node:
+internal/modules/cjs/loade
+r:1300:12)
+    at 
+TracingChannel.traceSync (
+node:diagnostics_channel:3
+28:14)
+    at wrapModuleLoad (nod
+e:internal/modules/cjs/loa
+der:245:24)
+    at loadCJSModuleWithMo
+duleLoad (node:internal/mo
+dules/esm/translators:339:
+3) {
+  clientVersion: '7.7.0',
+  errorCode: undefined,
+  retryable: undefined
+}
+
+Node.js v24.13.0

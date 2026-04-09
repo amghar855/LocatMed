@@ -1,0 +1,136 @@
+﻿Starting seed process...
+Seeding Pharmacies...
+node.exe : PrismaClientKno
+wnRequestError: 
+Au caractère Ligne:1 : 1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (P  
+  rismaClientKnownReque   
+ stError: :String) [],    
+ RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+Invalid `prisma.pharmacy.c
+reate()` invocation in
+C:\Users\Admin\Desktop\loc
+atemed\prisma\seed.ts:40:4
+3
+
+  37 }
+  38 if (!name_ar) 
+name_ar = name_fr;
+  39 
+ÔåÆ 40 const created = 
+await 
+prisma.pharmacy.create(
+Unique constraint failed 
+on the fields: 
+(`license_number`)
+    at 
+Gr.handleRequestError (C:\
+Users\Admin\Desktop\locate
+med\node_modules\@prisma\c
+lient\src\runtime\RequestH
+andler.ts:237:13)
+    at Gr.handleAndLogRequ
+estError (C:\Users\Admin\D
+esktop\locatemed\node_modu
+les\@prisma\client\src\run
+time\RequestHandler.ts:183
+:12)
+    at Gr.request (C:\User
+s\Admin\Desktop\locatemed\
+node_modules\@prisma\clien
+t\src\runtime\RequestHandl
+er.ts:152:12)
+    at async a (C:\Users\A
+dmin\Desktop\locatemed\nod
+e_modules\@prisma\client\s
+rc\runtime\getPrismaClient
+.ts:938:24)
+    at async main (C:\User
+s\Admin\Desktop\locatemed\
+prisma\seed.ts:40:21) {
+  code: 'P2002',
+  meta: {
+    modelName: 'Pharmacy',
+    driverAdapterError: 
+DriverAdapterError: 
+UniqueConstraintViolation
+        at PrismaLibSqlAda
+pter.onError (C:\Users\Adm
+in\Desktop\locatemed\node_
+modules\@prisma\adapter-li
+bsql\dist\index-node.js:32
+9:11)
+        at PrismaLibSqlAda
+pter.performIO (C:\Users\A
+dmin\Desktop\locatemed\nod
+e_modules\@prisma\adapter-
+libsql\dist\index-node.js:
+322:12)
+        at async PrismaLib
+SqlAdapter.queryRaw (C:\Us
+ers\Admin\Desktop\locateme
+d\node_modules\@prisma\ada
+pter-libsql\dist\index-nod
+e.js:290:65)
+        at async 
+e.interpretNode (C:\Users\
+Admin\Desktop\locatemed\no
+de_modules\@prisma\client-
+engine-runtime\src\interpr
+eter\query-interpreter.ts:
+186:26)
+        at async 
+e.interpretNode (C:\Users\
+Admin\Desktop\locatemed\no
+de_modules\@prisma\client-
+engine-runtime\src\interpr
+eter\query-interpreter.ts:
+213:41)
+        at async 
+e.interpretNode (C:\Users\
+Admin\Desktop\locatemed\no
+de_modules\@prisma\client-
+engine-runtime\src\interpr
+eter\query-interpreter.ts:
+272:41)
+        at async e.run (C:
+\Users\Admin\Desktop\locat
+emed\node_modules\@prisma\
+client-engine-runtime\src\
+interpreter\query-interpre
+ter.ts:94:23)
+        at async 
+e.execute (C:\Users\Admin\
+Desktop\locatemed\node_mod
+ules\@prisma\client\src\ru
+ntime\core\engines\client\
+LocalExecutor.ts:81:12)
+        at async 
+jt.request (C:\Users\Admin
+\Desktop\locatemed\node_mo
+dules\@prisma\client\src\r
+untime\core\engines\client
+\ClientEngine.ts:503:22)
+        at async 
+Object.singleLoader (C:\Us
+ers\Admin\Desktop\locateme
+d\node_modules\@prisma\cli
+ent\src\runtime\RequestHan
+dler.ts:112:26) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.6.0'
+}
